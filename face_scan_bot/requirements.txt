@@ -1,0 +1,8 @@
+insightface
+opencv-python
+numpy<2.3
+tqdm
+jinja2
+rich
+face_recognition
+pytest
